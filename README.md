@@ -163,8 +163,16 @@ All shadcn/ui components have been downloaded under `@/components/ui`.
 
 **Install Dependencies**
 
- npm i 
 
+After installing dependencies:
+
+npm install
+
+Create a .env.local file in the frontend root and add:
+
+NEXT_PUBLIC_API_URL=http://localhost:3001 || or the backend server api 
+
+This tells the frontend where the backend API is running.
 
  **To run**
  npm run dev 
