@@ -24,7 +24,7 @@ export default function Table({}: TableProps) {
   const [limit, setLimit] = useState(5);
 
  const fetchData = () => {
-   fetch(`http://localhost:3001/api/list`)
+   fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/list`)
      .then((res) => res.json())
      .then((items: Item[]) => setData(items))
      .catch((err) => console.error(err));
@@ -82,7 +82,10 @@ export default function Table({}: TableProps) {
             <tr
               key={`${item.type}-${item.id}`}
               className="hover:bg-gray-100 transition">
-              <td className="px-4 py-2">{index + 1}</td>
+              <td className="px-4 py-2">
+                {" "}
+                {(currentPage - 1) * limit + index + 1}
+              </td>
               <td className="px-4 py-2">
                 {item.type === "folder" ? "📁" : "📄"} {item.name}
               </td>

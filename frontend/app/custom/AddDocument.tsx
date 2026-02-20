@@ -32,7 +32,7 @@ export default function AddDocument({ onAdd }: Props) {
 
       file_type: file.type || "unknown",
     };
-    await fetch(`http://localhost:3001/api/documents`, {
+    await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/documents`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

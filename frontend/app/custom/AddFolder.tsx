@@ -24,7 +24,7 @@ export default function AddFolder({ onAdd }: Props) {
       return;
     }
 
-    await fetch(`http://localhost:3001/api/folders`, {
+    await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/folders`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
