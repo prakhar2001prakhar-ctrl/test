@@ -168,9 +168,14 @@ After installing dependencies:
 
 npm install
 
-Create a .env.local file in the frontend root and add:
+Create a `.env.local` file in the frontend root and add:
 
-NEXT_PUBLIC_API_URL=http://localhost:3001 || or the backend server api 
+```
+NEXT_PUBLIC_API_URL=http://localhost:<PORT>
+```
+
+Replace `<PORT>` with the port on which your backend server is running (e.g., 3001 or 3002).
+
 
 This tells the frontend where the backend API is running.
 
