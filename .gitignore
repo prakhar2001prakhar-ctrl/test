@@ -5,6 +5,7 @@ build/
 out/
 
 .env*
+!.env.example
 logs/
 *.log
 coverage/
